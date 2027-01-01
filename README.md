@@ -1,2 +1,3 @@
 # tomalcock-com
-Redirects tomalcock.com to my blog
+
+Forwards tomalcock.com to https://thomasalcock.com/.
